@@ -1,0 +1,7 @@
+jupyterlab
+matplotlib
+numpy
+pandas
+torch>=2.6,<3
+transformers>=4.48,<6
+scikit-learn
